@@ -1,9 +1,7 @@
 <!DOCTYPE html>
 <html lang="tr">
-
 <head>
     <link rel="icon" href="../is-makine/images/favicon-32x32.png" type="image/x-icon">
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Profesyonel Ağır Ekipman Yıkama Hizmetleri | Endüstriyel Temizlik Çözümleri</title>
@@ -54,7 +52,6 @@
         html {
             scroll-behavior: smooth;
         }
-
         body {
             font-family: 'Poppins', sans-serif;
             background-color: #f7fafc;
@@ -62,7 +59,6 @@
             padding: 0;
             margin: 0;
         }
-
         /* Hero Section */
         .hero-section {
             min-height: 50vh;
@@ -71,16 +67,14 @@
             background-size: cover;
             background-repeat: no-repeat;
             position: relative;
-            margin-top: 80px; /* Navbar yüksekliği kadar boşluk */
+            margin-top: 80px;
         }
-
         @media (min-width: 768px) {
             .hero-section {
-                height: calc(100vh - 80px); /* Masaüstünde tam ekran eksi navbar */
+                height: calc(100vh - 80px);
                 margin-top: 80px;
             }
         }
-
         /* Navbar Styles */
         .navbar {
             background: linear-gradient(135deg, #1a365d 0%, #2d3748 100%);
@@ -92,17 +86,14 @@
             z-index: 1000;
             box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
         }
-        
         .nav-item {
             position: relative;
             color: white;
             transition: color 0.3s;
         }
-        
         .nav-item:hover {
             color: #dd6b20;
         }
-        
         .nav-item::after {
             content: '';
             position: absolute;
@@ -113,21 +104,17 @@
             background-color: #dd6b20;
             transition: width 0.3s;
         }
-        
         .nav-item:hover::after, .nav-item.active::after {
             width: 100%;
         }
-        
         .mobile-menu {
             transform: translateX(100%);
             transition: transform 0.3s ease-in-out;
             background: linear-gradient(135deg, #1a365d 0%, #2d3748 100%);
         }
-        
         .mobile-menu.active {
             transform: translateX(0);
         }
-
         /* LOGO STİLLERİ */
         .logo-container {
             width: 80px;
@@ -140,48 +127,39 @@
             margin-right: 15px;
             overflow: hidden;
         }
-
         .logo-container img {
             width: 100%;
             height: 100%;
             object-fit: cover;
         }
-
         @media (max-width: 768px) {
             .logo-container {
                 width: 60px;
                 height: 60px;
             }
         }
-
         .service-card:hover {
             transform: translateY(-5px);
             box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
         }
-
         .custom-input {
             border: 1px solid #e2e8f0;
             transition: all 0.3s ease;
         }
-
         .custom-input:focus {
             border-color: #1a365d;
             box-shadow: 0 0 0 3px rgba(26, 54, 93, 0.1);
         }
-
         .custom-button {
             transition: all 0.3s ease;
         }
-
         .custom-button:hover {
             transform: translateY(-2px);
             box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
         }
-
         .stats-item {
             position: relative;
         }
-
         .stats-item::after {
             content: '';
             position: absolute;
@@ -191,34 +169,27 @@
             width: 1px;
             background-color: rgba(74, 85, 104, 0.3);
         }
-
         .stats-item:last-child::after {
             display: none;
         }
-
         @media (max-width: 768px) {
             .stats-item::after {
                 display: none;
             }
         }
-
         .gradient-bg {
             background: linear-gradient(135deg, #1a365d 0%, #2d3748 100%);
         }
-
         .modern-card {
             transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
         }
-
         .modern-card:hover {
             box-shadow: 0 14px 28px rgba(0, 0, 0, 0.1), 0 10px 10px rgba(0, 0, 0, 0.08);
         }
-
         .animated-underline {
             position: relative;
             display: inline-block;
         }
-
         .animated-underline::after {
             content: '';
             position: absolute;
@@ -230,33 +201,26 @@
             transform: scaleX(0);
             transition: transform 0.3s ease;
         }
-
         .animated-underline:hover::after {
             transform: scaleX(1);
         }
-
         @keyframes float {
             0% {
                 transform: translateY(0px);
             }
-
             50% {
                 transform: translateY(-10px);
             }
-
             100% {
                 transform: translateY(0px);
             }
         }
-
         .floating {
             animation: float 6s ease-in-out infinite;
         }
-
         .dropdown:hover .dropdown-menu {
             display: block;
         }
-
         .dropdown-menu {
             display: none;
             position: absolute;
@@ -270,12 +234,10 @@
             transform: translateY(10px);
             transition: all 0.3s ease;
         }
-
         .dropdown:hover .dropdown-menu {
             opacity: 1;
             transform: translateY(0);
         }
-
         .dropdown-menu a {
             color: #1a365d;
             padding: 12px 16px;
@@ -285,7 +247,6 @@
             position: relative;
             overflow: hidden;
         }
-
         .dropdown-menu a::before {
             content: '';
             position: absolute;
@@ -296,17 +257,14 @@
             background-color: #dd6b20;
             transition: width 0.3s ease;
         }
-
         .dropdown-menu a:hover::before {
             width: 100%;
         }
-
         .dropdown-menu a:hover {
             background-color: #f7fafc;
             color: #1a365d;
             padding-left: 20px;
         }
-
         .whatsapp-button {
             position: fixed;
             bottom: 30px;
@@ -324,12 +282,10 @@
             z-index: 999;
             transition: all 0.3s ease;
         }
-
         .whatsapp-button:hover {
             transform: scale(1.1);
             box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
         }
-
         .call-button {
             position: fixed;
             bottom: 100px;
@@ -347,12 +303,10 @@
             z-index: 999;
             transition: all 0.3s ease;
         }
-
         .call-button:hover {
             transform: scale(1.1);
             box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
         }
-
         .before-after-container {
             position: relative;
             width: 100%;
@@ -361,9 +315,8 @@
             box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
             border-radius: 8px;
             overflow: hidden;
-            touch-action: none; /* Mobil dokunmatik için önemli */
+            touch-action: none;
         }
-
         .before-after-container img {
             width: 100%;
             height: auto;
@@ -371,7 +324,6 @@
             user-select: none;
             -webkit-user-drag: none;
         }
-
         .before-after-container .before {
             position: absolute;
             top: 0;
@@ -379,16 +331,14 @@
             width: 50%;
             height: 100%;
             overflow: hidden;
-            pointer-events: none; /* Mobil dokunmatik için önemli */
+            pointer-events: none;
         }
-
         .before-after-container .before img {
             width: auto;
             height: 100%;
             max-width: none;
             pointer-events: none;
         }
-
         .before-after-container .slider-handle {
             position: absolute;
             top: 0;
@@ -399,9 +349,8 @@
             cursor: ew-resize;
             z-index: 10;
             transform: translateX(-50%);
-            touch-action: none; /* Mobil dokunmatik için önemli */
+            touch-action: none;
         }
-
         .before-after-container .slider-handle::after {
             content: '';
             position: absolute;
@@ -418,7 +367,6 @@
             justify-content: center;
             touch-action: none;
         }
-
         .before-after-container .slider-handle::before {
             content: '↔';
             position: absolute;
@@ -429,7 +377,6 @@
             font-weight: bold;
             font-size: 14px;
         }
-
         .before-after-labels {
             position: absolute;
             top: 20px;
@@ -440,7 +387,6 @@
             box-sizing: border-box;
             z-index: 5;
         }
-
         .before-after-labels span {
             background-color: rgba(0, 0, 0, 0.6);
             color: white;
@@ -449,53 +395,46 @@
             font-size: 14px;
             font-weight: bold;
         }
-
         .professional-footer {
             background: linear-gradient(135deg, #1a365d 0%, #2a4365 100%);
             border-top: 4px solid #dd6b20;
         }
-
         .footer-link {
             transition: all 0.3s ease;
         }
-
         .footer-link:hover {
             color: #dd6b20;
             transform: translateX(5px);
         }
-
         .video-gallery {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
             gap: 24px;
             max-width: 1000px;
             margin: 0 auto;
+            padding: 0 16px;
+            box-sizing: border-box;
         }
-
         .video-item {
             position: relative;
             cursor: pointer;
             transition: transform 0.3s ease;
         }
-
         .video-item:hover {
             transform: translateY(-5px);
         }
-
         .video-container {
             position: relative;
-            aspect-ratio: 9/16;
+            aspect-ratio: 9 / 16; /* DİK VİDEO - SABİT */
             background-color: #000;
             border-radius: 8px;
             overflow: hidden;
         }
-
         .video-container iframe {
             width: 100%;
             height: 100%;
-            object-fit: cover;
+            border: 0;
         }
-
         .video-controls {
             position: absolute;
             bottom: 0;
@@ -510,16 +449,13 @@
             transition: opacity 0.3s ease;
             z-index: 3;
         }
-
         .video-container:hover .video-controls {
             opacity: 1;
         }
-
         .volume-control {
             display: flex;
             align-items: center;
         }
-
         .volume-slider {
             -webkit-appearance: none;
             height: 4px;
@@ -527,7 +463,6 @@
             border-radius: 2px;
             outline: none;
         }
-
         .volume-slider::-webkit-slider-thumb {
             -webkit-appearance: none;
             width: 12px;
@@ -536,13 +471,11 @@
             border-radius: 50%;
             cursor: pointer;
         }
-
         .time {
             font-family: monospace;
             color: white;
             font-size: 12px;
         }
-
         .video-play-icon {
             position: absolute;
             top: 50%;
@@ -559,18 +492,15 @@
             transition: all 0.3s ease;
             z-index: 2;
         }
-
         .video-play-icon:hover {
             background-color: rgba(221, 107, 32, 1);
             transform: translate(-50%, -50%) scale(1.1);
         }
-
         .video-play-icon i {
             color: white;
             font-size: 24px;
             margin-left: 4px;
         }
-
         #videoModal {
             position: fixed;
             top: 0;
@@ -584,13 +514,11 @@
             justify-content: center;
             padding: 20px;
         }
-
         #videoModal video {
             width: 100%;
             max-width: 800px;
             max-height: 80vh;
         }
-
         #closeModal {
             position: absolute;
             top: 20px;
@@ -606,60 +534,51 @@
             justify-content: center;
             border-radius: 50%;
         }
-
         @media (max-width: 768px) {
             .video-gallery {
                 grid-template-columns: 1fr;
-                max-width: 400px;
+                max-width: 100%;
+                padding: 0 16px;
             }
-
+            .video-container {
+                aspect-ratio: 9 / 16; /* Mobilde de dikey kalır */
+                width: 100%;
+                margin: 0 auto;
+            }
             .video-play-icon {
                 width: 50px;
                 height: 50px;
             }
-
-            .video-controls {
-                padding: 6px;
-                font-size: 14px;
-            }
-
-            .volume-slider {
-                width: 60px;
-            }
-
             .logo-container {
                 width: 60px;
                 height: 60px;
             }
-
-            /* Mobil için özel stiller */
-            .before-after-container {
-                max-width: 100%;
-                margin: 20px auto;
-            }
-
+            /* Mobilde slider daha büyük ve dokunmaya uygun */
             .before-after-container .slider-handle {
                 width: 6px;
             }
-
             .before-after-container .slider-handle::after {
                 width: 50px;
                 height: 50px;
             }
         }
+        /* Mobil yatay kaydırmayı engelle */
+        @media (max-width: 768px) {
+            .video-container {
+                width: 100%;
+                margin: 0 auto;
+            }
+        }
     </style>
 </head>
-
 <body class="bg-neutral font-sans text-secondary">
-    <a href="https://wa.me/905555555555?text=Merhaba,yıkama%20hakkında%20bilgi%20almak%20istiyordum."
+    <a href="https://wa.me/905446858742?text=Merhaba,yıkama%20hakkında%20bilgi%20almak%20istiyordum."
         class="whatsapp-button" target="_blank">
         <i class="ri-whatsapp-fill"></i>
     </a>
-
-    <a href="tel:+905555555555" class="call-button">
+    <a href="tel:+905446858742" class="call-button">
         <i class="ri-phone-fill"></i>
     </a>
-
     <header class="navbar">
         <nav class="container mx-auto px-4 h-full flex items-center justify-between">
             <div class="flex items-center">
@@ -667,14 +586,12 @@
                     <img src="images/fırat-mobil-logo.JPG" alt="logo">
                 </div>
             </div>
-
             <div class="hidden md:flex items-center space-x-8">
                 <a href="index.html"
                     class="nav-item text-white font-medium hover:text-accent transition-colors duration-300 active">Ana
                     Sayfa</a>
                 <a href="hakkimizda.html"
                     class="nav-item text-white font-medium hover:text-accent transition-colors duration-300">Hakkımızda</a>
-
                 <div class="dropdown relative">
                     <button
                         class="nav-item text-white font-medium hover:text-accent transition-colors duration-300 flex items-center">
@@ -688,18 +605,15 @@
                         <a href="is-makine-yikama.html" class="hover:bg-light">İŞ MAKİNESİ YIKAMA</a>
                     </div>
                 </div>
-
                 <a href="iletisim.html"
                     class="nav-item text-white font-medium hover:text-accent transition-colors duration-300">İletişim</a>
             </div>
-
             <div class="md:hidden flex items-center">
                 <button id="mobile-menu-button" class="text-white w-10 h-10 flex items-center justify-center">
                     <i class="ri-menu-line ri-2x"></i>
                 </button>
             </div>
         </nav>
-
         <div id="mobile-menu"
             class="mobile-menu fixed top-20 right-0 w-full h-screen gradient-bg bg-opacity-95 z-40 md:hidden">
             <div class="flex flex-col items-center pt-10 space-y-6">
@@ -708,7 +622,6 @@
                     Sayfa</a>
                 <a href="hakkimizda.html"
                     class="nav-item text-white text-xl font-medium hover:text-accent transition-colors duration-300">Hakkımızda</a>
-
                 <div class="w-full text-center">
                     <button id="mobile-services-button"
                         class="nav-item text-white text-xl font-medium hover:text-accent transition-colors duration-300 flex items-center justify-center mx-auto">
@@ -724,13 +637,11 @@
                         <a href="is-makine-yikama.html" class="block py-2 text-white/80 hover:text-accent">İŞ MAKİNESİ YIKAMA</a>
                     </div>
                 </div>
-
                 <a href="iletisim.html"
                     class="nav-item text-white text-xl font-medium hover:text-accent transition-colors duration-300">İletişim</a>
             </div>
         </div>
     </header>
-
     <section class="hero-section" style="background-image: url('images/anasayfa-revize.png')">
         <div class="w-full h-full bg-gradient-to-r from-primary/80 to-transparent">
             <div class="container mx-auto px-4 h-full flex items-center">
@@ -743,8 +654,7 @@
                         görünümünüzü koruyun.
                     </p>
                     <div class="flex flex-col sm:flex-row gap-4">
-                        <a href="hizmetlerimiz.html"
-                            class="px-8 py-4 bg-accent text-white rounded-button font-medium hover:bg-opacity-90 transition-all duration-300 text-center whitespace-nowrap custom-button">Hizmetlerimiz</a>
+
                         <a href="iletisim.html"
                             class="px-8 py-4 bg-white text-primary rounded-button font-medium hover:bg-opacity-90 transition-all duration-300 text-center whitespace-nowrap custom-button">İletişim</a>
                     </div>
@@ -752,7 +662,6 @@
             </div>
         </div>
     </section>
-
     <section class="bg-white py-12">
         <div class="container mx-auto px-4">
             <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
@@ -775,7 +684,6 @@
             </div>
         </div>
     </section>
-
     <section class="py-20 bg-neutral">
         <div class="container mx-auto px-4">
             <div class="flex flex-col md:flex-row items-center gap-12">
@@ -842,203 +750,46 @@
             </div>
         </div>
     </section>
-
-    <section class="py-20 bg-white">
+    <section class="py-20 bg-neutral">
         <div class="container mx-auto px-4">
             <div class="text-center max-w-3xl mx-auto mb-16">
                 <h2 class="text-3xl md:text-4xl font-bold text-primary mb-6 font-heading">
-                    Uzmanlık Alanlarımız
+                    Hizmetlerimizi Yakından İzleyin
                 </h2>
                 <p class="text-secondary">
-                    Farklı türdeki ağır ekipman ve endüstriyel makineler için kapsamlı temizlik çözümleri sunuyoruz.
-                    Hizmetlerimiz, ekipman ömrünü uzatmak, güvenliği artırmak ve profesyonel görünümü korumak için
-                    tasarlanmıştır.
+                    Ekipmanlarınızı nasıl titizlikle temizlediğimizi ve onlara nasıl yeni bir görünüm kazandırdığımızı
+                    gösteren videolarımızı izleyin.
                 </p>
             </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div
-                    class="service-card bg-neutral rounded-lg overflow-hidden shadow-lg transition-all duration-300 modern-card">
-                    <div class="h-64 overflow-hidden">
-                        <img src="../images/vinc-yikama-2.png"
-                            alt="Vinç Yıkama" class="w-full h-full object-cover object-top">
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold text-primary mb-3 font-heading">
-                            VİNÇ YIKAMA
-                        </h3>
-                        <p class="text-secondary mb-6">
-                            Mobil ve sabit vinçleriniz için özel temizlik çözümleri. Yüksek basınçlı sistemlerle tüm
-                            vinç bileşenlerinin derinlemesine temizliği.
-                        </p>
-                        <ul class="mb-6 space-y-2">
-                            <li class="flex items-center text-sm text-secondary">
-                                <i class="ri-checkbox-circle-line text-accent mr-2"></i>
-                                Yüksek basınçlı yıkama sistemleri
-                            </li>
-                            <li class="flex items-center text-sm text-secondary">
-                                <i class="ri-checkbox-circle-line text-accent mr-2"></i>
-                                Hidrolik sistem temizliği
-                            </li>
-                            <li class="flex items-center text-sm text-secondary">
-                                <i class="ri-checkbox-circle-line text-accent mr-2"></i>
-                                Korozyon önleyici uygulamalar
-                            </li>
-                        </ul>
-                        <a href="iletisim.html"
-                            class="inline-block px-6 py-2 bg-primary text-white rounded-button font-medium hover:bg-opacity-90 transition-all duration-300 whitespace-nowrap custom-button">İletişim</a>
+            <!-- VİDEO GALERİ - DİK VİDEOLAR (9/16) - MOBİLDE SIKIŞMADAN GÖSTERİM -->
+            <div class="video-gallery">
+                <div class="video-item">
+                    <div class="video-container">
+                        <iframe src="https://drive.google.com/file/d/1PaRFw7PzIGb5hhz3mguxiI80La6l8VVy/preview"
+                                width="100%" height="100%" allow="autoplay" allowfullscreen></iframe>
                     </div>
                 </div>
-
-                <div
-                    class="service-card bg-neutral rounded-lg overflow-hidden shadow-lg transition-all duration-300 modern-card">
-                    <div class="h-64 overflow-hidden">
-                        <img src="../images/tünel.png"
-                            alt="Asfalt ve Yol Makineleri Yıkama" class="w-full h-full object-cover object-top">
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold text-primary mb-3 font-heading">
-                            ASFALT VE YOL MAKİNELERİ YIKAMA
-                        </h3>
-                        <p class="text-secondary mb-6">
-                            Finisörler, silindirler ve diğer yol yapım ekipmanlarının özel temizliği. Asfalt ve bitüm
-                            kalıntılarının etkili şekilde temizlenmesi.
-                        </p>
-                        <ul class="mb-6 space-y-2">
-                            <li class="flex items-center text-sm text-secondary">
-                                <i class="ri-checkbox-circle-line text-accent mr-2"></i>
-                                Özel çözücülerle asfalt temizliği
-                            </li>
-                            <li class="flex items-center text-sm text-secondary">
-                                <i class="ri-checkbox-circle-line text-accent mr-2"></i>
-                                Bant ve konveyör temizliği
-                            </li>
-                            <li class="flex items-center text-sm text-secondary">
-                                <i class="ri-checkbox-circle-line text-accent mr-2"></i>
-                                Yağ ve gres çözme
-                            </li>
-                        </ul>
-                        <a href="iletisim.html"
-                            class="inline-block px-6 py-2 bg-primary text-white rounded-button font-medium hover:bg-opacity-90 transition-all duration-300 whitespace-nowrap custom-button">İletişim</a>
+                <div class="video-item">
+                    <div class="video-container">
+                        <iframe src="https://drive.google.com/file/d/1HjfmTvepOMjKeOQg0EXPJ_d-eqQvHB1V/preview"
+                                width="100%" height="100%" allow="autoplay" allowfullscreen></iframe>
                     </div>
                 </div>
-
-                <div
-                    class="service-card bg-neutral rounded-lg overflow-hidden shadow-lg transition-all duration-300 modern-card">
-                    <div class="h-64 overflow-hidden">
-                        <img src="../images/maden-2.png"
-                            alt="Tünel ve Maden Makineleri Yıkama" class="w-full h-full object-cover object-top">
-                    </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold text-primary mb-3 font-heading">
-                            TÜNEL VE MADEN MAKİNELERİ YIKAMA
-                        </h3>
-                        <p class="text-secondary mb-6">
-                            Delici makineler, kazıcılar ve diğer maden ekipmanlarının kapsamlı temizliği. Mineral
-                            kalıntıları ve toz birikintilerinin giderilmesi.
-                        </p>
-                        <ul class="mb-6 space-y-2">
-                            <li class="flex items-center text-sm text-secondary">
-                                <i class="ri-checkbox-circle-line text-accent mr-2"></i>
-                                Yüksek basınçlı yıkama sistemleri
-                            </li>
-                            <li class="flex items-center text-sm text-secondary">
-                                <i class="ri-checkbox-circle-line text-accent mr-2"></i>
-                                Hidrolik sistem temizliği
-                            </li>
-                            <li class="flex items-center text-sm text-secondary">
-                                <i class="ri-checkbox-circle-line text-accent mr-2"></i>
-                                Korozyon önleyici uygulamalar
-                            </li>
-                        </ul>
-                        <a href="iletisim.html"
-                            class="inline-block px-6 py-2 bg-primary text-white rounded-button font-medium hover:bg-opacity-90 transition-all duration-300 whitespace-nowrap custom-button">İletişim</a>
+                <div class="video-item">
+                    <div class="video-container">
+                        <iframe src="https://drive.google.com/file/d/1fFM4Y1aRndueadhS5x412PDkBkgG58uW/preview"
+                                width="100%" height="100%" allow="autoplay" allowfullscreen></iframe>
                     </div>
                 </div>
-            </div>
-            <div class="text-center mt-12">
-                <a href="hizmetlerimiz.html"
-                    class="inline-block px-8 py-3 bg-accent text-white rounded-button font-medium hover:bg-opacity-90 transition-all duration-300 whitespace-nowrap custom-button">Tüm
-                    Hizmetlerimizi Gör</a>
-            </div>
-        </div>
-    </section>
-
- <section class="py-20 bg-neutral">
-    <div class="container mx-auto px-4">
-        <div class="text-center max-w-3xl mx-auto mb-16">
-            <h2 class="text-3xl md:text-4xl font-bold text-primary mb-6 font-heading">
-                Hizmetlerimizi Yakından İzleyin
-            </h2>
-            <p class="text-secondary">
-                Ekipmanlarınızı nasıl titizlikle temizlediğimizi ve onlara nasıl yeni bir görünüm kazandırdığımızı
-                gösteren videolarımızı izleyin.
-            </p>
-        </div>
-
-        <!-- GÜNCELLENMİŞ 2x2 VİDEO GALERİ -->
-        <div class="video-gallery">
-            <!-- Video 1 -->
-            <div class="video-item">
-                <div class="video-container">
-                    <iframe src="https://drive.google.com/file/d/1PaRFw7PzIGb5hhz3mguxiI80La6l8VVy/preview" 
-                            width="100%" 
-                            height="100%"
-                            allow="autoplay"
-                            allowfullscreen></iframe>
-                </div>
-            </div>
-
-            <!-- Video 2 -->
-            <div class="video-item">
-                <div class="video-container">
-                    <iframe src="https://drive.google.com/file/d/1HjfmTvepOMjKeOQg0EXPJ_d-eqQvHB1V/preview"
-                            width="100%"
-                            height="100%"
-                            allow="autoplay"
-                            allowfullscreen></iframe>
-                </div>
-            </div>
-
-            <!-- Video 3 -->
-            <div class="video-item">
-                <div class="video-container">
-                    <iframe src="https://drive.google.com/file/d/1fFM4Y1aRndueadhS5x412PDkBkgG58uW/preview"
-                            width="100%"
-                            height="100%"
-                            allow="autoplay"
-                            allowfullscreen></iframe>
-                </div>
-            </div>
-
-            <!-- Video 4 -->
-            <div class="video-item">
-                <div class="video-container">
-                    <iframe src="https://drive.google.com/file/d/1j5SZOxB-cJGE49eHpMGPFikgbjRptf7J/preview"
-                            width="100%"
-                            height="100%"
-                            allow="autoplay"
-                            allowfullscreen></iframe>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>  
-            <!-- Fullscreen Video Modal -->
-            <div id="videoModal" class="fixed inset-0 z-50 bg-black/90 hidden items-center justify-center p-4">
-                <div class="relative w-full max-w-4xl">
-                    <button id="closeModal"
-                        class="absolute -top-12 right-0 text-white text-3xl hover:text-accent transition-colors">
-                        <i class="ri-close-line"></i>
-                    </button>
-                    <video id="modalVideo" class="w-full" controls>
-                        Tarayıcınız video etiketini desteklemiyor.
-                    </video>
+                <div class="video-item">
+                    <div class="video-container">
+                        <iframe src="https://drive.google.com/file/d/1j5SZOxB-cJGE49eHpMGPFikgbjRptf7J/preview"
+                                width="100%" height="100%" allow="autoplay" allowfullscreen></iframe>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
-
     <section class="py-20 bg-white">
         <div class="container mx-auto px-4">
             <div class="text-center max-w-3xl mx-auto mb-16">
@@ -1050,7 +801,6 @@
                     etkileşimli galeri ile kendi gözlerinizle görün.
                 </p>
             </div>
-
             <div class="before-after-container">
                 <img src="images/2-1.png" alt="After" class="after-image">
                 <div class="before-image before">
@@ -1064,7 +814,6 @@
             </div>
         </div>
     </section>
-
     <footer class="professional-footer py-12 text-white">
         <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
             <div class="col-span-full md:col-span-1 text-center md:text-left">
@@ -1079,7 +828,6 @@
                     Ekipmanlarınızın ömrünü uzatın.
                 </p>
             </div>
-
             <div>
                 <h4 class="font-bold text-accent mb-4 text-lg">Hizmetlerimiz</h4>
                 <ul class="space-y-2">
@@ -1096,7 +844,6 @@
                                 class="ri-arrow-right-s-line mr-2"></i>İş Makinesi Yıkama</a></li>
                 </ul>
             </div>
-
             <div>
                 <h4 class="font-bold text-accent mb-4 text-lg">Hızlı Bağlantılar</h4>
                 <ul class="space-y-2">
@@ -1116,33 +863,29 @@
             <p class="text-white/70 text-sm">&copy; 2025 Fırat Mobil Yıkama. Tüm hakları saklıdır.</p>
         </div>
     </footer>
-
     <script>
         // Mobile Menu Toggle
         const mobileMenuButton = document.getElementById('mobile-menu-button');
         const mobileMenu = document.getElementById('mobile-menu');
         const mobileServicesButton = document.getElementById('mobile-services-button');
         const mobileServicesMenu = document.getElementById('mobile-services-menu');
-
         mobileMenuButton.addEventListener('click', () => {
             mobileMenu.classList.toggle('active');
         });
-
         mobileServicesButton.addEventListener('click', () => {
             mobileServicesMenu.classList.toggle('hidden');
         });
 
-        // Before-After Slider - GÜNCELLENMİŞ MOBİL DESTEKLİ SÜRÜM
+        // Before-After Slider - GÜNCELLENMİŞ: MOBİLDE TAM ÇALIŞIR
         const beforeAfterContainer = document.querySelector('.before-after-container');
         const beforeImage = document.querySelector('.before-image');
         const sliderHandle = document.querySelector('.slider-handle');
-
         let isDragging = false;
         let startX = 0;
         let startWidth = 0;
 
         if (sliderHandle) {
-            // Mouse events for desktop
+            // Mouse (desktop)
             sliderHandle.addEventListener('mousedown', (e) => {
                 isDragging = true;
                 startX = e.clientX;
@@ -1151,221 +894,50 @@
                 e.preventDefault();
             });
 
-            // Touch events for mobile
+            // Touch (mobile)
             sliderHandle.addEventListener('touchstart', (e) => {
                 isDragging = true;
                 startX = e.touches[0].clientX;
                 startWidth = parseInt(window.getComputedStyle(beforeImage).width, 10);
                 beforeAfterContainer.classList.add('resizing');
-                e.preventDefault();
-            });
+                e.preventDefault(); // Mobil kaydırmayı engelle
+            }, { passive: false });
 
-            // Mouse move for desktop
+            // Mouse move
             document.addEventListener('mousemove', (e) => {
                 if (!isDragging) return;
-                
-                const containerRect = beforeAfterContainer.getBoundingClientRect();
-                let x = e.clientX - containerRect.left;
-                
-                // Limit within container bounds
-                x = Math.max(0, Math.min(x, containerRect.width));
-                
-                const percent = (x / containerRect.width) * 100;
+                const rect = beforeAfterContainer.getBoundingClientRect();
+                let x = e.clientX - rect.left;
+                x = Math.max(0, Math.min(x, rect.width));
+                const percent = (x / rect.width) * 100;
                 beforeImage.style.width = `${percent}%`;
                 sliderHandle.style.left = `${percent}%`;
             });
 
-            // Touch move for mobile
+            // Touch move
             document.addEventListener('touchmove', (e) => {
                 if (!isDragging) return;
-                
-                const containerRect = beforeAfterContainer.getBoundingClientRect();
-                let x = e.touches[0].clientX - containerRect.left;
-                
-                // Limit within container bounds
-                x = Math.max(0, Math.min(x, containerRect.width));
-                
-                const percent = (x / containerRect.width) * 100;
+                const rect = beforeAfterContainer.getBoundingClientRect();
+                let x = e.touches[0].clientX - rect.left;
+                x = Math.max(0, Math.min(x, rect.width));
+                const percent = (x / rect.width) * 100;
                 beforeImage.style.width = `${percent}%`;
                 sliderHandle.style.left = `${percent}%`;
-            });
+                e.preventDefault(); // Önemli: sayfanın kaymasını engeller
+            }, { passive: false });
 
-            // Mouse up for desktop
+            // Mouse up
             document.addEventListener('mouseup', () => {
                 isDragging = false;
                 beforeAfterContainer.classList.remove('resizing');
             });
 
-            // Touch end for mobile
+            // Touch end
             document.addEventListener('touchend', () => {
                 isDragging = false;
                 beforeAfterContainer.classList.remove('resizing');
             });
-
-            // Prevent default touch behavior
-            document.addEventListener('touchstart', (e) => {
-                if (e.target === sliderHandle || e.target === beforeAfterContainer) {
-                    e.preventDefault();
-                }
-            }, { passive: false });
         }
-
-        // Video Kontrolleri ve Modal İşlevselliği
-        document.addEventListener('DOMContentLoaded', function () {
-            // Tüm videoları seç
-            const videos = document.querySelectorAll('.video-container video');
-            const videoModal = document.getElementById('videoModal');
-            const modalVideo = document.getElementById('modalVideo');
-            const closeModal = document.getElementById('closeModal');
-
-            // Her video için kontrol ekle
-            videos.forEach(video => {
-                const container = video.closest('.video-container');
-                const playPauseBtn = container.querySelector('.play-pause');
-                const muteBtn = container.querySelector('.mute');
-                const volumeSlider = container.querySelector('.volume-slider');
-                const currentTime = container.querySelector('.current-time');
-                const duration = container.querySelector('.duration');
-                const playIcon = container.querySelector('.video-play-icon');
-
-                // Oynat/Duraklat butonu
-                if (playPauseBtn) {
-                    playPauseBtn.addEventListener('click', (e) => {
-                        e.stopPropagation();
-                        togglePlayPause();
-                    });
-                }
-
-                // Video üzerine tıklandığında
-                if (container) {
-                    container.addEventListener('click', () => {
-                        if (video.paused) {
-                            video.play();
-                            if (playIcon) playIcon.style.display = 'none';
-                            if (playPauseBtn) playPauseBtn.innerHTML = '<i class="ri-pause-fill"></i>';
-                        } else {
-                            video.pause();
-                            if (playIcon) playIcon.style.display = 'flex';
-                            if (playPauseBtn) playPauseBtn.innerHTML = '<i class="ri-play-fill"></i>';
-                        }
-                    });
-                }
-
-                // Play icon tıklandığında
-                if (playIcon) {
-                    playIcon.addEventListener('click', (e) => {
-                        e.stopPropagation();
-                        video.play();
-                        playIcon.style.display = 'none';
-                        if (playPauseBtn) playPauseBtn.innerHTML = '<i class="ri-pause-fill"></i>';
-                    });
-                }
-
-                // Video oynatma durumu değiştiğinde
-                video.addEventListener('play', () => {
-                    if (playIcon) playIcon.style.display = 'none';
-                    if (playPauseBtn) playPauseBtn.innerHTML = '<i class="ri-pause-fill"></i>';
-                });
-
-                video.addEventListener('pause', () => {
-                    if (playIcon) playIcon.style.display = 'flex';
-                    if (playPauseBtn) playPauseBtn.innerHTML = '<i class="ri-play-fill"></i>';
-                });
-
-                // Ses kontrolü
-                if (muteBtn) {
-                    muteBtn.addEventListener('click', () => {
-                        video.muted = !video.muted;
-                        muteBtn.innerHTML = video.muted ?
-                            '<i class="ri-volume-mute-fill"></i>' :
-                            '<i class="ri-volume-up-fill"></i>';
-                    });
-                }
-
-                if (volumeSlider) {
-                    volumeSlider.addEventListener('input', () => {
-                        video.volume = volumeSlider.value;
-                        video.muted = false;
-                        if (muteBtn) muteBtn.innerHTML = '<i class="ri-volume-up-fill"></i>';
-                    });
-                }
-
-                // Süre güncelleme
-                video.addEventListener('loadedmetadata', () => {
-                    if (duration) duration.textContent = formatTime(video.duration);
-                });
-
-                video.addEventListener('timeupdate', () => {
-                    if (currentTime) currentTime.textContent = formatTime(video.currentTime);
-                });
-
-                // Tam ekran modu için tıklama
-                if (container) {
-                    container.addEventListener('dblclick', () => {
-                        openFullscreenVideo(video);
-                    });
-                }
-
-                // Video sona erdiğinde
-                video.addEventListener('ended', () => {
-                    if (playIcon) playIcon.style.display = 'flex';
-                    if (playPauseBtn) playPauseBtn.innerHTML = '<i class="ri-play-fill"></i>';
-                    video.currentTime = 0;
-                });
-
-                function togglePlayPause() {
-                    if (video.paused) {
-                        video.play();
-                        if (playPauseBtn) playPauseBtn.innerHTML = '<i class="ri-pause-fill"></i>';
-                    } else {
-                        video.pause();
-                        if (playPauseBtn) playPauseBtn.innerHTML = '<i class="ri-play-fill"></i>';
-                    }
-                }
-            });
-
-            // Modal kapatma
-            if (closeModal) {
-                closeModal.addEventListener('click', () => {
-                    if (modalVideo) modalVideo.pause();
-                    videoModal.style.display = 'none';
-                });
-            }
-
-            // Modal dışına tıklanırsa kapat
-            if (videoModal) {
-                videoModal.addEventListener('click', (e) => {
-                    if (e.target === videoModal) {
-                        if (modalVideo) modalVideo.pause();
-                        videoModal.style.display = 'none';
-                    }
-                });
-            }
-
-            // Tam ekran video açma fonksiyonu
-            function openFullscreenVideo(videoElement) {
-                if (modalVideo) {
-                    modalVideo.src = videoElement.currentSrc;
-                    modalVideo.currentTime = videoElement.currentTime;
-                    modalVideo.volume = videoElement.volume;
-                    modalVideo.muted = videoElement.muted;
-
-                    if (!videoElement.paused) {
-                        modalVideo.play();
-                    }
-
-                    videoModal.style.display = 'flex';
-                }
-            }
-
-            // Zaman formatlama fonksiyonu
-            function formatTime(seconds) {
-                const minutes = Math.floor(seconds / 60);
-                const secs = Math.floor(seconds % 60);
-                return `${minutes}:${secs < 10 ? '0' : ''}${secs}`;
-            }
-        });
     </script>
 </body>
-
 </html>
